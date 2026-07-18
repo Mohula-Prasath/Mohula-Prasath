@@ -53,7 +53,7 @@ Building data-driven solutions through machine learning, analytics, and intellig
 ### Reach
 
 **LinkedIn**  
-[LINKEDIN](https://www.linkedin.com/in/mohul-prasath-94a901324/)
+(https://www.linkedin.com/in/mohul-prasath-94a901324/)
 
 ---
 
