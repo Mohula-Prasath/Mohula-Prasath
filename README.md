@@ -1,4 +1,4 @@
-# Mohula Prasath Balasankar
+# Mohula Prasath B
 
 Building data-driven solutions through machine learning, analytics, and intelligent software systems.
 
