@@ -1,7 +1,5 @@
 # Mohula Prasath B
 
-Building machine learning solutions that transform complex data into scalable, real-world applications.
-
 ### Focus
 
 - End-to-end Machine Learning pipelines
